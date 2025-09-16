@@ -1,0 +1,2 @@
+# Personality-Prediction-for-Facebook-like-app-using-Zodiac-Sign-and-OCEAN-Model
+This project aims to build a social media app (similar to Facebook) that can predict a user’s personality using two key inputs:  Their Zodiac Sign  Their OCEAN personality traits (also known as the Big Five)  The goal is to enhance user interaction by customizing content, friend suggestions, and app experience based on personality type.
